@@ -5,7 +5,7 @@ const db = require('./database');
 // --- Configuration ---
 const token = process.env.TELEGRAM_BOT_TOKEN;
 if (!token) {
-    console.error('Error: TELEGRAM_BOT_TOKEN is not defined in .env');
+    console.error('❌ ERROR: TELEGRAM_BOT_TOKEN is missing! Please set it in your environment variables.');
     process.exit(1);
 }
 
